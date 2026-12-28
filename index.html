@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official institutional information for [College Name], an institution in development.">
+  <title>[College Name] | Institutional Website</title>
+
+  <style>
+    :root {
+      --navy: #142b49;
+      --blue: #244b70;
+      --gold: #c5a45d;
+      --light: #f4f6f9;
+      --text: #293747;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .notice {
+      background: #fff5dc;
+      color: #59441a;
+      text-align: center;
+      padding: 10px 18px;
+      font-size: 13px;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 22px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .brand h1 {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      letter-spacing: 1px;
+    }
+
+    .brand p {
+      color: #d8c69b;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e4c77d;
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(12,31,54,.94),
+        rgba(12,31,54,.65)),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?w=1800");
+      background-size: cover;
+      background-position: center;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      padding: 65px 9%;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: #e4c77d;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(36px, 5vw, 57px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      max-width: 600px;
+      color: #edf1f6;
+    }
+
+    .section {
+      padding: 70px 9%;
+    }
+
+    .section-light {
+      background: var(--light);
+    }
+
+    .section-title {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 4px;
+      background: var(--gold);
+      margin-bottom: 25px;
+    }
+
+    .intro {
+      max-width: 850px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: white;
+      padding: 27px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 18px rgba(0,0,0,.06);
+    }
+
+    .card h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-family: Georgia, serif;
+      font-size: 21px;
+    }
+
+    .card p {
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      background: #fff0cf;
+      color: #654b12;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .accreditation {
+      background: var(--navy);
+      color: white;
+    }
+
+    .accreditation .section-title {
+      color: white;
+    }
+
+    .accreditation a {
+      color: #e4c77d;
+    }
+
+    .accreditation p {
+      max-width: 850px;
+      margin-bottom: 15px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 24px;
+      background: var(--gold);
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #0c1d32;
+      color: #d4dce6;
+      padding: 35px 9%;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        padding: 20px 6%;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 55px 7%;
+      }
+
+      .section {
+        padding: 50px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="notice">
+    INSTITUTIONAL DEVELOPMENT NOTICE:
+    This institution is currently in the planning and development stage.
+  </div>
+
+  <header>
+    <div class="brand">
+      <h1>[College Name]</h1>
+      <p>Institutional Website</p>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#academics">Academics</a>
+      <a href="#governance">Governance</a>
+      <a href="#student-services">Student Services</a>
+      <a href="#accreditation">Accreditation</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Higher Education • Institutional Development</div>
+        <h2>Building Opportunities Through Higher Education</h2>
+        <p>
+          Welcome to [College Name]. We are developing an institution
+          dedicated to academic excellence, student achievement,
+          educational access, and community engagement.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="intro">
+        <h2 class="section-title">About the Institution</h2>
+        <div class="gold-line"></div>
+
+        <p>
+          [College Name] is an institution in development with the
+          proposed purpose of providing accessible, high-quality
+          postsecondary education. The institution is developing its
+          organizational structure, academic framework, policies,
+          resources, and institutional governance.
+        </p>
+
+        <br>
+
+        <h3>Institutional Mission</h3>
+        <p>
+          [Insert the formally adopted institutional mission statement
+          once approved by the governing authority.]
+        </p>
+
+        <br>
+
+        <h3>Institutional Vision</h3>
+        <p>
+          [Insert the formally approved institutional vision statement.]
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-light" id="academics">
+      <h2 class="section-title">Academic Programs</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        The institution is developing its academic program framework,
+        degree pathways, general education curriculum, and student
+        learning outcomes.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="status">In development</span>
+          <h3>Associate Degrees</h3>
+          <p>
+            Proposed degree programs and academic pathways will be
+            published following formal approval and authorization.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="status">In development</span>
+          <h3>General Education</h3>
+          <p>
+            General education requirements and institutional learning
+            outcomes are being developed.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="status">In development</span>
+          <h3>Academic Policies</h3>
+          <p>
+            Academic standards, curriculum governance, and educational
+            policies will be published when approved.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="student-services">
+      <h2 class="section-title">Student Support Services</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        The institution is planning a framework for student support,
+        academic guidance, access, and educational success.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Admissions</h3>
+          <p>Admissions policies and procedures are in development.</p>
+        </div>
+
+        <div class="card">
+          <h3>Academic Counseling</h3>
+          <p>Student advising and counseling services are in development.</p>
+        </div>
+
+        <div class="card">
+          <h3>Learning Resources</h3>
+          <p>Library and instructional support resources are being planned.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="governance">
+      <h2 class="section-title">Governance and Leadership</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        Institutional governance and administrative structures are
+        being developed to support responsible leadership,
+        accountability, and effective decision-making.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Governing Board</h3>
+          <p>Board structure, authority, and policies.</p>
+        </div>
+
+        <div class="card">
+          <h3>Administration</h3>
+          <p>Institutional leadership and administrative responsibilities.</p>
+        </div>
+
+        <div class="card">
+          <h3>Faculty Governance</h3>
+          <p>Faculty participation in academic and institutional matters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Institutional Effectiveness</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        The institution is developing its planning, evaluation,
+        assessment, and continuous improvement framework.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Strategic Planning</h3>
+          <p>Institutional goals, priorities, and planning processes.</p>
+        </div>
+
+        <div class="card">
+          <h3>Learning Outcomes</h3>
+          <p>Assessment of student learning and educational achievement.</p>
+        </div>
+
+        <div class="card">
+          <h3>Continuous Improvement</h3>
+          <p>Evaluation of institutional performance and effectiveness.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section accreditation" id="accreditation">
+      <h2 class="section-title">Accreditation and Institutional Transparency</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        [College Name] is developing its institutional policies,
+        documentation, and operational capacity with reference to
+        applicable requirements of the Accrediting Commission for
+        Community and Junior Colleges (ACCJC).
+      </p>
+
+      <p>
+        The institution has not represented itself as accredited by
+        ACCJC. Any future eligibility or accreditation status will
+        be communicated accurately and in accordance with applicable
+        Commission policies.
+      </p>
+
+      <p>
+        Official accreditor:
+        <a href="https://accjc.org/" target="_blank" rel="noopener">
+          Accrediting Commission for Community and Junior Colleges
+        </a>
+      </p>
+
+      <a class="button"
+         href="https://accjc.org/eligibility-requirements-standards-policies/">
+        View ACCJC Requirements
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>[College Name]</strong></p>
+    <p>Institutional website – planning and development stage.</p>
+    <p>[Insert official institutional address when established]</p>
+    <p>[Insert official contact information when established]</p>
+    <p>&copy; 2026 [College Name]. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
